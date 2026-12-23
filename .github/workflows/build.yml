@@ -11,6 +11,7 @@ on:
       - '!release-please--*'
     paths:
       - '.github/workflows/build.yaml'
+      - '.github/settings.xml'
       - '**/src/**'
       - '**/pom.xml'
       - 'checkstyle-suppressions.xml'
