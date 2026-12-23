@@ -33,6 +33,7 @@ jobs:
       - name: Build and verify all modules
         run: >-
           mvn
+          --settings .github/settings.xml
           --batch-mode
           --activate-profiles=checkstyle,spotbugs,coverage
           "-DrepoBaseUrl=${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}"
